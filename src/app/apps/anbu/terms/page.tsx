@@ -48,7 +48,7 @@ export default function AnbuTermsPage() {
 
           <section>
             <h2 className="text-lg font-semibold text-foreground mb-3">6. 개인정보</h2>
-            <p>앱이 다루는 휴대폰 번호, 등록한 연락처 등 개인정보의 처리는 <a href="https://masterlyu.github.io/anbu-privacy/" className="underline">개인정보처리방침</a>을 따릅니다.</p>
+            <p>앱이 다루는 휴대폰 번호, 등록한 연락처 등 개인정보의 처리는 <a href="/apps/anbu/privacy" className="underline">개인정보처리방침</a>을 따릅니다.</p>
           </section>
 
           <section>
